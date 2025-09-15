@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import imagesOfHeadphone from '../assets/imagesOfHeadphone.jpg'
+// import imagesOfHeadphone from '../assets/imagesOfHeadphone.jpg'
 import { FaTrash } from "react-icons/fa";
 import products from "../Common/products";
 import type { product } from "../Common/type";
@@ -46,7 +46,7 @@ export default function AddCart() {
          {buyProduct && buyProduct.map((p)=>(
             <div className="flex flex-col">
             <div className=" h-30 mt-3 grid grid-cols-2">
-            <img className="h-3/4 m-2 mt-1" src={imagesOfHeadphone}/>
+            <img className="w-40 h-30 object-fit rounded-xl shadow-md ml-4" src={p.imageUrl}/>
             <div className="p-4 grid grid-cols-2">
                 <div>
                     <span><p className="name">{p.name}</p></span>
@@ -73,6 +73,7 @@ export default function AddCart() {
             <span className="float-right text-center px-2 m-2">Rs. 2323</span>
             <br/>
             <button className="bg-blue-400 rounded px-4 h-10 w-90 ml-5">Checkout</button>
+            
         </div>
       </div>
     </div>

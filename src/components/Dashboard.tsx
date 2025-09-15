@@ -4,11 +4,11 @@ function Dashboard() {
   return (
     <div className="min-h-screen bg-gray-100 flex flex-col">
       <header className="bg-black text-white p-4 shadow-md flex flex-row">
-        <h1 className="text-2xl font-bold">Headphone Wala</h1>
+        <h1 className="text-2xl font-bold">Product Wala</h1>
         <nav className="px-4 mx-4 text-xl ">
             <Link to="/product" className="mx-4">All_products</Link>
             <Link to='/product' className="mx-4">Categary</Link>
-            <Link to='/product' className="mx-4">Brnad</Link>
+            <Link to='/product' className="mx-4">Brand</Link>
             <Link to='/product' className="mx-4">Sale</Link>
             <Link to='/product' className="mx-4">Blog</Link>
         </nav>

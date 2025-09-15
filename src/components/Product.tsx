@@ -1,5 +1,5 @@
 import { useNavigate, useParams } from "react-router-dom"
-import imageOfHeadphone from '../assets/imagesOfHeadphone.jpg'
+// import imageOfHeadphone from '../assets/imagesOfHeadphone.jpg'
 import products from "../Common/products";
 import { useEffect, useState } from "react";
 import { FaInfoCircle, FaStar } from "react-icons/fa";
@@ -11,12 +11,14 @@ function Product() {
         id:number,
         name:string,
         description:string,
+        imageUrl:string,
         price:number
     }
     const [pro,setPro]=useState<productType | undefined>(
         {id: 0, 
         name: "unknown",
         description: "Track your fitness, heart rate, and notifications",
+        imageUrl:"not found",
         price: 0.0 }
     )
 
@@ -28,7 +30,7 @@ function Product() {
   return (
     <div>
         <div className="bg-white shadow rounded-2xl p-6 m-6 h-screen grid md:grid-cols-2 ">
-            <img className="h-screen pb-10" src={imageOfHeadphone}/>
+            <img className="h-screen pb-10" src={pro?.imageUrl}/>
             <div className="p-6 ml-6">
                 <button onClick={() => navigate(-1) } className="text-gray-600 bg-blue-500 text-white rounded-2xl px-4 py-2 mb-6 float-right">
             back
